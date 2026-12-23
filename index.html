@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Noter – Privacy Policy</title>
   <meta name="description" content="Privacy Policy for the Noter Chrome extension. 100% local, on-device storage with zero tracking and zero servers." />
+  <link rel="icon" type="image/png" href="logo.png" />
   <style>
     :root {
       --bg: #f8fafc;
@@ -63,17 +64,15 @@
       margin-bottom: 36px;
     }
 
-    .logo-badge {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 56px;
-      height: 56px;
+    .logo-img {
+      width: 64px;
+      height: 64px;
       border-radius: 16px;
-      background: var(--accent-soft);
-      border: 1px solid rgba(245, 158, 11, 0.35);
-      font-size: 26px;
-      margin-bottom: 16px;
+      object-fit: cover;
+      display: block;
+      margin: 0 auto 16px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
     }
 
     h1 {
@@ -274,7 +273,7 @@
 <body>
   <main class="container">
     <header class="hero">
-      <div class="logo-badge" aria-hidden="true">📝</div>
+      <img class="logo-img" src="logo.png" alt="Noter logo" width="64" height="64" />
       <h1>Noter Privacy Policy</h1>
       <p class="subtitle">
         Your notes belong to you. Noter stores everything directly on your device—with no accounts, no tracking, and no external servers.
