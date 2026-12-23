@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Noter – Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for the Noter Chrome extension. 100% local, on-device storage with zero tracking and zero servers." />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-subtle: #f1f5f9;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --accent: #f59e0b;
+      --accent-soft: #fef3c7;
+      --accent-text: #92400e;
+      --success-soft: #dcfce7;
+      --success-text: #166534;
+      --shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.08);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --surface-subtle: #1e293b;
+        --text: #f1f5f9;
+        --text-muted: #94a3b8;
+        --border: #1f2937;
+        --accent: #fbbf24;
+        --accent-soft: rgba(251, 191, 36, 0.14);
+        --accent-text: #fde68a;
+        --success-soft: rgba(34, 197, 94, 0.14);
+        --success-text: #86efac;
+        --shadow: 0 12px 32px -12px rgba(0, 0, 0, 0.5);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+
+    /* Hero Header */
+    .hero {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+
+    .logo-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      font-size: 26px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4vw, 2.5rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      margin: 0 0 10px;
+    }
+
+    .subtitle {
+      font-size: 1.08rem;
+      color: var(--text-muted);
+      max-width: 560px;
+      margin: 0 auto 20px;
+    }
+
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      background: var(--success-soft);
+      color: var(--success-text);
+    }
+
+    .updated {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    /* Highlight Banner */
+    .summary-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .summary-box strong {
+      color: var(--text);
+    }
+
+    .summary-box p {
+      margin: 0;
+      color: var(--text-muted);
+    }
+
+    /* Section Cards */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px 28px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .card h2 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin: 0 0 14px;
+      letter-spacing: -0.01em;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .card p {
+      margin: 0 0 12px;
+      color: var(--text-muted);
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .card ul {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--text-muted);
+    }
+
+    .card li {
+      margin-bottom: 10px;
+    }
+
+    .card li:last-child {
+      margin-bottom: 0;
+    }
+
+    .card li strong {
+      color: var(--text);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--surface-subtle);
+      color: var(--text);
+      padding: 2px 6px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+
+    .note {
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      color: var(--accent-text);
+      font-size: 0.92rem;
+    }
+
+    /* Permissions Grid */
+    .perm-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 6px;
+    }
+
+    .perm-table tr {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .perm-table tr:last-child {
+      border-bottom: none;
+    }
+
+    .perm-table td {
+      padding: 12px 0;
+      vertical-align: top;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .perm-table td:first-child {
+      width: 190px;
+      padding-right: 16px;
+      white-space: nowrap;
+    }
+
+    @media (max-width: 600px) {
+      .perm-table td {
+        display: block;
+        width: 100% !important;
+        padding: 4px 0;
+      }
+      .perm-table tr {
+        display: block;
+        padding: 10px 0;
+      }
+      .card {
+        padding: 22px 20px;
+      }
+    }
+
+    /* Contact Card */
+    .contact-link {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 10px 18px;
+      border-radius: 10px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-weight: 600;
+      text-decoration: none;
+      transition: border-color 0.15s ease;
+    }
+
+    .contact-link:hover {
+      border-color: var(--accent);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="logo-badge" aria-hidden="true">📝</div>
+      <h1>Noter Privacy Policy</h1>
+      <p class="subtitle">
+        Your notes belong to you. Noter stores everything directly on your device—with no accounts, no tracking, and no external servers.
+      </p>
+      <div class="pills">
+        <span class="pill">✓ On-Device Only</span>
+        <span class="pill">✓ No Servers</span>
+        <span class="pill">✓ Zero Tracking</span>
+      </div>
+      <p class="updated">Last updated: December 23, 2026</p>
+    </header>
+
+    <section class="summary-box">
+      <p>
+        <strong>Short version:</strong> Noter is a browser extension that lets you attach sticky notes and highlights to web pages. Everything you save stays inside your own browser's local storage. Noter makes <strong>no network requests</strong> and never sends your data to the developer or any third party.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>📦 What Noter Stores</h2>
+      <ul>
+        <li><strong>Your notes and highlights:</strong> the note text you write, the text you highlight, and a short snippet of surrounding words used to relocate the highlight when you revisit the page.</li>
+        <li><strong>Page reference details:</strong> the page address (with <code>#hash</code> fragments and marketing parameters like <code>utm_*</code> removed) and the page title, so your notes can reappear on the right page and show up in your popup list.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>💾 Where It Is Stored</h2>
+      <p>
+        All data is stored exclusively on your own device using Chrome's built-in extension storage (<code>chrome.storage.local</code>). Noter has <strong>no server, no account, no analytics, no advertising, and no tracking</strong>.
+      </p>
+      <div class="note">
+        <strong>Security note:</strong> Notes are not encrypted on disk—like other local browser extension storage, anyone with access to your computer account or browser profile can read them.
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>🚫 What Noter Does Not Do</h2>
+      <ul>
+        <li>It does <strong>not</strong> read or store page content other than the text you explicitly choose to highlight.</li>
+        <li>It does <strong>not</strong> save notes on pages whose URL contains a sign-in token or similar secret (such as <code>?token=</code>, <code>?session=</code>, or <code>?api_key=</code>), on non-web pages, or in private/incognito windows.</li>
+        <li>It does <strong>not</strong> sell, share, rent, or transfer your data to third parties.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>🎛️ Your Control</h2>
+      <ul>
+        <li><strong>Delete anytime:</strong> Remove a single note with its <strong>✕</strong> button, clear all notes for a page from the popup, or wipe everything using <strong>Delete all notes</strong>.</li>
+        <li><strong>Local export:</strong> Using <strong>Export</strong> downloads a JSON backup file directly to your device. Because it contains page addresses and note text, keep that file private.</li>
+        <li><strong>Uninstall to wipe:</strong> Uninstalling Noter from Chrome immediately deletes all of its stored data.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>🔑 Browser Permissions</h2>
+      <table class="perm-table">
+        <tr>
+          <td><code>storage</code></td>
+          <td>Saves your notes, highlights, and sticky-note positions locally on your device.</td>
+        </tr>
+        <tr>
+          <td><code>contextMenus</code></td>
+          <td>Adds the right-click menu options "Add sticky note" and "Highlight &amp; add note".</td>
+        </tr>
+        <tr>
+          <td><code>activeTab</code></td>
+          <td>Lets the toolbar popup and keyboard shortcut (<code>Alt+Shift+N</code>) act on the tab you are currently viewing.</td>
+        </tr>
+        <tr>
+          <td><code>http://*/*</code> &amp; <code>https://*/*</code></td>
+          <td>Allows the content script to display your saved highlights and sticky notes when you return to an annotated page.</td>
+        </tr>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>📬 Contact</h2>
+      <p>Have a question about privacy, security, or this policy? Reach out anytime:</p>
+      <a class="contact-link" href="mailto:your-email@example.com">your-email@example.com</a>
+    </section>
+
+    <footer>
+      Noter Browser Extension • Built for private, on-device web annotation
+    </footer>
+  </main>
+</body>
+</html>
